@@ -1,14 +1,19 @@
 {
- "target": "2026-12-31",
+ "target": "2027-01-01",
  "base_date": "2026-12-31",
- "complete": true,
+ "complete": false,
  "missing_insurers": [],
  "log": [
   {
    "label": "기준일",
+   "date": "2027-01-01",
+   "rows": 0,
+   "result": "공시 없음"
+  },
+  {
+   "label": "기준일",
    "date": "2026-12-31",
-   "rows": 1815,
-   "result": "저장"
+   "result": "저장분"
   }
  ]
 }
